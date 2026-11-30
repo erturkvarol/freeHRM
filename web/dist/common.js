@@ -1,1 +1,531 @@
-var _0x5b9f=['getMinutes','Cannot\x20call\x20a\x20class\x20as\x20a\x20function','title','parse','You\x20have\x20no\x20new\x20notifications','April','width','toString','default','replace','Wednesday','#_url_#','prototype','status',',top=','getNotifications','less\x20than\x20a\x20minute\x20ago','#notifications',',height=','__esModule','&url=','call','Cannot\x20find\x20module\x20\x27','time','serverGMToffset','November','June',',left=','\x20new\x20notifications','setItem','March','getMySQLFormatDate','invalidateTable','May','#_fromName_#','December','exports','notification','remove','configurable','css','#_count_#','getTime','url','getFullYear','function','.label-danger','You\x20have\x20','getTimezoneOffset','height','each','Share\x20on\x20Facebook','value','\x20minutes\x20ago','RequestCache','find','setData','open','August','round','baseUrl','substring','setBaseUrl','./SocialShare','width=550,height=260,scrollbars=yes,resizable=yes,toolbar=no,directories=no,location=no,menubar=no,status=no,left=200,top=200','https://www.linkedin.com/cws/share?url=','setServerGMToffset','setupTimeUtils','Friday','.navbar\x20.menu','convertToRelativeTime','renderNotification','storage','\x20at\x20','timeUtils','service.php','#_header_#','renderNotifications','length','templates','about\x20an\x20hour\x20ago','October','abs','setupNotifications','.notificationTime','January','html','Saturday','type','code','split','attr','getUTCDate','getLineBreakString','getItem','#_message_#','getJSON','July','getMonth','Thursday','getData','SUCCESS','Monday','\x20new\x20notification','./Notifications','slimscroll','data','getHours','./RequestCache','Share\x20on\x20Google','#_notifications_#','defineProperty','enumerable','message','setTimeUtils','concat','key','http://twitter.com/share?text=','./TimeUtils','width=','keys','about\x20a\x20minute\x20ago','writable','notifications','#_time_#','SocialShare'];(function(_0x564018,_0x5b9fbc){var _0x300ec8=function(_0x2fc2ea){while(--_0x2fc2ea){_0x564018['push'](_0x564018['shift']());}};_0x300ec8(++_0x5b9fbc);}(_0x5b9f,0xc7));var _0x300e=function(_0x564018,_0x5b9fbc){_0x564018=_0x564018-0x0;var _0x300ec8=_0x5b9f[_0x564018];return _0x300ec8;};!function e(_0x2fc2ea,_0x5cd01e,_0xefd048){function _0x12104e(_0x442ba4,_0x2fb44f){var _0x13568e=_0x300e;if(!_0x5cd01e[_0x442ba4]){if(!_0x2fc2ea[_0x442ba4]){var _0x5d5849=_0x13568e('0x62')==typeof require&&require;if(!_0x2fb44f&&_0x5d5849)return _0x5d5849(_0x442ba4,!0x0);if(_0x3d8dbb)return _0x3d8dbb(_0x442ba4,!0x0);var _0x100a3a=new Error(_0x13568e('0x4b')+_0x442ba4+'\x27');throw _0x100a3a[_0x13568e('0x10')]='MODULE_NOT_FOUND',_0x100a3a;}var _0x24f1ef=_0x5cd01e[_0x442ba4]={'exports':{}};_0x2fc2ea[_0x442ba4][0x0][_0x13568e('0x4a')](_0x24f1ef['exports'],function(_0x3f7737){return _0x12104e(_0x2fc2ea[_0x442ba4][0x1][_0x3f7737]||_0x3f7737);},_0x24f1ef,_0x24f1ef[_0x13568e('0x59')],e,_0x2fc2ea,_0x5cd01e,_0xefd048);}return _0x5cd01e[_0x442ba4][_0x13568e('0x59')];}for(var _0x3d8dbb='function'==typeof require&&require,_0x109bca=0x0;_0x109bca<_0xefd048['length'];_0x109bca++)_0x12104e(_0xefd048[_0x109bca]);return _0x12104e;}({0x1:[function(_0x4e8715,_0x4854b3,_0x320af7){var _0x16696e=_0x300e;'use strict';function _0x36fd7(_0x213122,_0xb98fb5){var _0x142811=_0x300e;for(var _0x155013=0x0;_0x155013<_0xb98fb5[_0x142811('0x5')];_0x155013++){var _0x375872=_0xb98fb5[_0x155013];_0x375872[_0x142811('0x27')]=_0x375872['enumerable']||!0x1,_0x375872[_0x142811('0x5c')]=!0x0,_0x142811('0x69')in _0x375872&&(_0x375872[_0x142811('0x31')]=!0x0),Object[_0x142811('0x26')](_0x213122,_0x375872['key'],_0x375872);}}Object[_0x16696e('0x26')](_0x320af7,_0x16696e('0x48'),{'value':!0x0}),_0x320af7['default']=void 0x0;var _0x4863d7=function(){var _0x26e61b=_0x16696e;function _0x19f083(){var _0x5afa73=_0x300e;!function(_0x12b6bb,_0x2a449b){var _0x12bf41=_0x300e;if(!(_0x12b6bb instanceof _0x2a449b))throw new TypeError(_0x12bf41('0x36'));}(this,_0x19f083),this[_0x5afa73('0x71')]='',this[_0x5afa73('0x6')]={};}var _0x5d4cf2,_0x30c57c,_0x30323d;return _0x5d4cf2=_0x19f083,(_0x30c57c=[{'key':'setBaseUrl','value':function(_0x5ae980){var _0x277af1=_0x300e;this[_0x277af1('0x71')]=_0x5ae980;}},{'key':'setTemplates','value':function(_0x3c23be){var _0x5c6160=_0x300e;this[_0x5c6160('0x6')]=_0x3c23be;}},{'key':_0x26e61b('0x29'),'value':function(_0x21c1c8){var _0x24c34c=_0x26e61b;this[_0x24c34c('0x1')]=_0x21c1c8;}},{'key':_0x26e61b('0x44'),'value':function(_0x34efa6,_0x23b7c2){var _0x4adf47=_0x26e61b,_0x28d26d=this;$[_0x4adf47('0x17')](this['baseUrl'],{'a':_0x4adf47('0x44')},function(_0x1698c8){var _0x7a8a8c=_0x4adf47;_0x7a8a8c('0x1c')===_0x1698c8[_0x7a8a8c('0x42')]&&_0x28d26d['renderNotifications'](_0x1698c8[_0x7a8a8c('0x21')][0x1],_0x1698c8[_0x7a8a8c('0x21')][0x0]);});}},{'key':'clearPendingNotifications','value':function(_0x17f9cc,_0x2d33c5){var _0xdf74b3=_0x26e61b;$[_0xdf74b3('0x17')](this[_0xdf74b3('0x71')],{'a':'clearNotifications'},function(_0x547b14){});}},{'key':_0x26e61b('0x4'),'value':function(_0x314c99,_0x55755f){var _0xdbfbba=_0x26e61b;if(0x0!==_0x314c99[_0xdbfbba('0x5')]){var _0x1cb102=this[_0xdbfbba('0x6')]['notifications'];_0x55755f>0x0?(_0x1cb102=_0x1cb102[_0xdbfbba('0x3e')](_0xdbfbba('0x5e'),_0x55755f),_0x1cb102=_0x55755f>0x1?_0x1cb102['replace'](_0xdbfbba('0x3'),_0xdbfbba('0x64')['concat'](_0x55755f,_0xdbfbba('0x51'))):_0x1cb102[_0xdbfbba('0x3e')](_0xdbfbba('0x3'),_0xdbfbba('0x64')[_0xdbfbba('0x2a')](_0x55755f,_0xdbfbba('0x1e')))):_0x1cb102=(_0x1cb102=_0x1cb102[_0xdbfbba('0x3e')](_0xdbfbba('0x5e'),''))[_0xdbfbba('0x3e')](_0xdbfbba('0x3'),_0xdbfbba('0x39'));var _0x59c393='';for(var _0x2eb0c5 in _0x314c99)_0x59c393+=this[_0xdbfbba('0x7c')](_0x314c99[_0x2eb0c5]);_0x1cb102=_0x1cb102[_0xdbfbba('0x3e')](_0xdbfbba('0x25'),_0x59c393);var _0x4bdf42=$(_0x1cb102);0x0===_0x55755f&&_0x4bdf42[_0xdbfbba('0x6c')](_0xdbfbba('0x63'))[_0xdbfbba('0x5b')](),_0x4bdf42['attr']('id',_0xdbfbba('0x32')),$(_0xdbfbba('0x46'))['replaceWith'](_0x4bdf42),$(_0xdbfbba('0x7a'))[_0xdbfbba('0x20')]({'height':'320px','alwaysVisible':!0x1,'size':'3px'})[_0xdbfbba('0x5d')]('width','100%'),this[_0xdbfbba('0x1')]['convertToRelativeTime']($(_0xdbfbba('0xb')));}}},{'key':_0x26e61b('0x7c'),'value':function(_0x3e8a95){var _0x2af1eb=_0x26e61b,_0x3c991c=this[_0x2af1eb('0x6')][_0x2af1eb('0x5a')];_0x3c991c=_0x3c991c[_0x2af1eb('0x3e')]('#_image_#',_0x3e8a95['image']);try{var _0x11d069=JSON[_0x2af1eb('0x38')](_0x3e8a95['action']);_0x3c991c=_0x3c991c[_0x2af1eb('0x3e')](_0x2af1eb('0x40'),this['baseUrl'][_0x2af1eb('0x3e')](_0x2af1eb('0x2'),'?')+_0x11d069[_0x2af1eb('0x60')]);}catch(_0xea80fb){_0x3c991c=_0x3c991c[_0x2af1eb('0x3e')](_0x2af1eb('0x40'),'');}return _0x3c991c=(_0x3c991c=(_0x3c991c=_0x3c991c['replace'](_0x2af1eb('0x33'),_0x3e8a95[_0x2af1eb('0x4c')]))['replace'](_0x2af1eb('0x57'),_0x3e8a95[_0x2af1eb('0xf')]))[_0x2af1eb('0x3e')](_0x2af1eb('0x16'),this[_0x2af1eb('0x14')](_0x3e8a95[_0x2af1eb('0x28')],0x1b));}},{'key':_0x26e61b('0x14'),'value':function(_0x3c55b4,_0x16371b){var _0x1e11aa=_0x26e61b,_0x5c5f48='';try{for(var _0xb69735=_0x3c55b4['split']('\x20'),_0x1b2542=0x0,_0x5cbfe5=0x0;_0x5cbfe5<_0xb69735[_0x1e11aa('0x5')];_0x5cbfe5++)(_0x1b2542+=_0xb69735[_0x5cbfe5]['length']+0x1)>_0x16371b?(_0x5c5f48+=''[_0x1e11aa('0x2a')](_0xb69735[_0x5cbfe5],'<br/>'),_0x1b2542=0x0):_0x5c5f48+=''[_0x1e11aa('0x2a')](_0xb69735[_0x5cbfe5],'\x20');}catch(_0x20fd0c){}return _0x5c5f48;}}])&&_0x36fd7(_0x5d4cf2[_0x26e61b('0x41')],_0x30c57c),_0x30323d&&_0x36fd7(_0x5d4cf2,_0x30323d),_0x19f083;}();_0x320af7[_0x16696e('0x3d')]=_0x4863d7;},{}],0x2:[function(_0x4db967,_0x4f3c86,_0x44ea24){var _0xbd1378=_0x300e;'use strict';function _0x50139e(_0x913136,_0x40ade0){var _0x42d2af=_0x300e;if(!(_0x913136 instanceof _0x40ade0))throw new TypeError(_0x42d2af('0x36'));}function _0x3a4ecb(_0x4c6378,_0x2122b7){var _0x22f367=_0x300e;for(var _0x5af4f1=0x0;_0x5af4f1<_0x2122b7[_0x22f367('0x5')];_0x5af4f1++){var _0x1b7b19=_0x2122b7[_0x5af4f1];_0x1b7b19[_0x22f367('0x27')]=_0x1b7b19['enumerable']||!0x1,_0x1b7b19[_0x22f367('0x5c')]=!0x0,'value'in _0x1b7b19&&(_0x1b7b19[_0x22f367('0x31')]=!0x0),Object['defineProperty'](_0x4c6378,_0x1b7b19[_0x22f367('0x2b')],_0x1b7b19);}}function _0x51ac47(_0x411fff,_0x5ad523,_0x18eebe){var _0x45f539=_0x300e;return _0x5ad523&&_0x3a4ecb(_0x411fff[_0x45f539('0x41')],_0x5ad523),_0x18eebe&&_0x3a4ecb(_0x411fff,_0x18eebe),_0x411fff;}Object[_0xbd1378('0x26')](_0x44ea24,_0xbd1378('0x48'),{'value':!0x0}),_0x44ea24['default']=void 0x0;var _0xc4f427=function(){var _0x1f2b9a=_0xbd1378;function _0x541243(){var _0x1ab25e=_0x300e;_0x50139e(this,_0x541243),this[_0x1ab25e('0x21')]={};}return _0x51ac47(_0x541243,[{'key':_0x1f2b9a('0x15'),'value':function(_0x406e9a){var _0x42ba7e=_0x1f2b9a;return this[_0x42ba7e('0x21')][_0x406e9a];}},{'key':_0x1f2b9a('0x52'),'value':function(_0x2e5b5b,_0xa5f89){this['data'][_0x2e5b5b]=_0xa5f89;}},{'key':'removeAllByPrefix','value':function(_0x2fdd99){var _0x113959=_0x1f2b9a;for(var _0x14b1e0=Object[_0x113959('0x2f')](this[_0x113959('0x21')]),_0xd239a=0x0;_0xd239a<_0x14b1e0[_0x113959('0x5')];_0xd239a++)_0x14b1e0[_0xd239a]['indexOf'](_0x2fdd99)>0x0&&delete this[_0x113959('0x21')][_0x14b1e0[_0xd239a]];}}]),_0x541243;}(),_0x1fc6a0=function(){var _0x316ae2=_0xbd1378;function _0x343bdb(_0x1cf253){var _0x24c2d7=_0x300e;_0x50139e(this,_0x343bdb),this[_0x24c2d7('0x7d')]=_0x1cf253||new _0xc4f427();}return _0x51ac47(_0x343bdb,[{'key':'getKey','value':function(_0x10b57e,_0x1755a8){var _0xfa8e4f=_0x300e,_0x46181b=''['concat'](_0x10b57e,'|');for(var _0x53b4f0 in _0x1755a8)_0x46181b+=''[_0xfa8e4f('0x2a')](_0x53b4f0,'=')[_0xfa8e4f('0x2a')](_0x1755a8[_0x53b4f0],'|');return _0x46181b;}},{'key':_0x316ae2('0x55'),'value':function(_0x4896c3){var _0x5b5a93=_0x316ae2;this[_0x5b5a93('0x7d')]['removeAllByPrefix']('t='[_0x5b5a93('0x2a')](_0x4896c3));}},{'key':_0x316ae2('0x1b'),'value':function(_0x2e782d){var _0x5e22b6=_0x316ae2,_0x19d895=this[_0x5e22b6('0x7d')][_0x5e22b6('0x15')](_0x2e782d);return _0x19d895||null;}},{'key':_0x316ae2('0x6d'),'value':function(_0x4a6ec1,_0x46d992){var _0x5ce37c=_0x316ae2;return void 0x0!==_0x46d992['status']&&null!=_0x46d992[_0x5ce37c('0x42')]&&'SUCCESS'!==_0x46d992[_0x5ce37c('0x42')]?null:(this[_0x5ce37c('0x7d')][_0x5ce37c('0x52')](_0x4a6ec1,_0x46d992),_0x46d992);}}]),_0x343bdb;}();_0x44ea24['default']=_0x1fc6a0;},{}],0x3:[function(_0xb9f55f,_0x5d7e40,_0x40cfb4){var _0x184bea=_0x300e;'use strict';Object[_0x184bea('0x26')](_0x40cfb4,'__esModule',{'value':!0x0}),_0x40cfb4[_0x184bea('0x3d')]=void 0x0;var _0x10c84f={'facebook':function(_0x1ba4d3){var _0x5be79f=_0x184bea,_0x4f8506=screen[_0x5be79f('0x3b')]/0x2-0x15e,_0x105912=screen[_0x5be79f('0x66')]/0x2-0xfa;return _0x1ba4d3='https://www.facebook.com/sharer/sharer.php?u='[_0x5be79f('0x2a')](encodeURIComponent(_0x1ba4d3)),window[_0x5be79f('0x6e')](_0x1ba4d3,_0x5be79f('0x68'),_0x5be79f('0x2e')['concat'](0x2bc,_0x5be79f('0x47'))[_0x5be79f('0x2a')](0x1f4,',left=')[_0x5be79f('0x2a')](_0x4f8506,_0x5be79f('0x43'))[_0x5be79f('0x2a')](_0x105912)),!0x1;},'google':function(_0x51c604){var _0x27ba1e=_0x184bea,_0x25f4ac=screen['width']/0x2-0xfa,_0x9056e1=screen[_0x27ba1e('0x66')]/0x2-0xfa;return _0x51c604='https://plus.google.com/share?url='[_0x27ba1e('0x2a')](encodeURIComponent(_0x51c604)),window[_0x27ba1e('0x6e')](_0x51c604,_0x27ba1e('0x24'),'width='[_0x27ba1e('0x2a')](0x1f4,',height=')['concat'](0x1f4,_0x27ba1e('0x50'))[_0x27ba1e('0x2a')](_0x25f4ac,_0x27ba1e('0x43'))[_0x27ba1e('0x2a')](_0x9056e1)),!0x1;},'linkedin':function(_0x23f78a){var _0x30315f=_0x184bea,_0x42ae8b=screen[_0x30315f('0x3b')]/0x2-0xfa,_0x3d483a=screen[_0x30315f('0x66')]/0x2-0xfa;return _0x23f78a=_0x30315f('0x76')[_0x30315f('0x2a')](encodeURIComponent(_0x23f78a)),window['open'](_0x23f78a,'Share\x20on\x20Linked\x20in',_0x30315f('0x2e')[_0x30315f('0x2a')](0x1f4,_0x30315f('0x47'))[_0x30315f('0x2a')](0x1f4,_0x30315f('0x50'))[_0x30315f('0x2a')](_0x42ae8b,_0x30315f('0x43'))[_0x30315f('0x2a')](_0x3d483a)),!0x1;},'twitter':function(_0x11c0c0,_0x4ce08e){var _0x1f55d7=_0x184bea;return window[_0x1f55d7('0x6e')](_0x1f55d7('0x2c')['concat'](escape(_0x4ce08e),_0x1f55d7('0x49'))['concat'](escape(_0x11c0c0)),'popup',_0x1f55d7('0x75')),!0x1;}};_0x40cfb4[_0x184bea('0x3d')]=_0x10c84f;},{}],0x4:[function(_0x29caa5,_0xdcdb53,_0x4c4dba){var _0x5166dc=_0x300e;'use strict';function _0x537369(_0x7cb0d0,_0x5a8496){var _0x2f6eee=_0x300e;for(var _0x4ed215=0x0;_0x4ed215<_0x5a8496[_0x2f6eee('0x5')];_0x4ed215++){var _0x75622f=_0x5a8496[_0x4ed215];_0x75622f[_0x2f6eee('0x27')]=_0x75622f[_0x2f6eee('0x27')]||!0x1,_0x75622f[_0x2f6eee('0x5c')]=!0x0,_0x2f6eee('0x69')in _0x75622f&&(_0x75622f[_0x2f6eee('0x31')]=!0x0),Object['defineProperty'](_0x7cb0d0,_0x75622f[_0x2f6eee('0x2b')],_0x75622f);}}Object[_0x5166dc('0x26')](_0x4c4dba,'__esModule',{'value':!0x0}),_0x4c4dba[_0x5166dc('0x3d')]=void 0x0;var _0x3029a3=function(){var _0x58a598=_0x5166dc;function _0x526484(){!function(_0x2892e1,_0x480244){var _0x4df560=_0x300e;if(!(_0x2892e1 instanceof _0x480244))throw new TypeError(_0x4df560('0x36'));}(this,_0x526484);}var _0xd290e9,_0x461688,_0x17aa91;return _0xd290e9=_0x526484,(_0x461688=[{'key':'setServerGMToffset','value':function(_0x20809c){var _0x180fd8=_0x300e;this[_0x180fd8('0x4d')]=_0x20809c;}},{'key':_0x58a598('0x54'),'value':function(_0x1a5ff2){var _0x26f9d5=_0x58a598,_0x1e3c08=function(_0xdc5bcd){return _0xdc5bcd<0xa?'0'['concat'](_0xdc5bcd):_0xdc5bcd;};return''[_0x26f9d5('0x2a')](_0x1a5ff2['getUTCFullYear'](),'-')[_0x26f9d5('0x2a')](_0x1e3c08(_0x1a5ff2['getUTCMonth']()+0x1),'-')[_0x26f9d5('0x2a')](_0x1e3c08(_0x1a5ff2[_0x26f9d5('0x13')]()));}},{'key':_0x58a598('0x7b'),'value':function(_0xbefd7f){var _0x2b6940=_0x58a598,_0x1a61ed=function(_0x547ec2,_0x1b104b){var _0x218457=_0x300e,_0x57f238='am',_0x5b4df8=_0x547ec2;_0x5b4df8>=0xc&&(_0x57f238='pm',_0x5b4df8>0xc&&(_0x5b4df8-=0xc));var _0x41ce39='';_0x1b104b<0xa&&(_0x41ce39='0');var _0x16550c='';return 0x0===_0x547ec2&&(_0x16550c='0'),_0x218457('0x0')['concat'](_0x16550c)['concat'](_0x5b4df8,':')['concat'](_0x41ce39)['concat'](_0x1b104b)['concat'](_0x57f238);},_0x582964=new Date(),_0x46085f=[_0x2b6940('0xc'),'February',_0x2b6940('0x53'),_0x2b6940('0x3a'),_0x2b6940('0x56'),_0x2b6940('0x4f'),_0x2b6940('0x18'),_0x2b6940('0x6f'),'September',_0x2b6940('0x8'),_0x2b6940('0x4e'),_0x2b6940('0x58')],_0x56d8dc=['Sunday',_0x2b6940('0x1d'),'Tuesday',_0x2b6940('0x3f'),_0x2b6940('0x1a'),_0x2b6940('0x79'),_0x2b6940('0xe')],_0x38f3dc=0x3c*(this['serverGMToffset']- -new Date()[_0x2b6940('0x65')]()/0x3c)*0x3c*0x3e8;_0xbefd7f[_0x2b6940('0x67')](function(){var _0x4f591a=_0x2b6940;try{var _0x1c6fbd=$(this)['html']()[_0x4f591a('0x11')]('\x20'),_0x567923=_0x1c6fbd[0x0],_0x53e203=_0x1c6fbd[0x1],_0x326c2a=_0x567923[_0x4f591a('0x11')]('-'),_0x2ea1f7=_0x326c2a[0x0],_0x4577e7=_0x326c2a[0x1]-0x1,_0x13ecf7=_0x326c2a[0x2],_0x24b4f0=_0x53e203[_0x4f591a('0x11')](':'),_0x11b72b=_0x24b4f0[0x0],_0x4880a2=_0x24b4f0[0x1],_0x2e4663=_0x24b4f0[0x2],_0x1f4257=new Date(_0x2ea1f7,_0x4577e7,_0x13ecf7,_0x11b72b,_0x4880a2,_0x2e4663)[_0x4f591a('0x5f')](),_0x5d1c37=new Date(_0x1f4257-_0x38f3dc),_0x5cc970=_0x5d1c37[_0x4f591a('0x3c')]('d'),_0x445b81=_0x5d1c37[_0x4f591a('0x61')](),_0x345aef=_0x5d1c37[_0x4f591a('0x22')](),_0x206905=_0x5d1c37[_0x4f591a('0x35')](),_0x186200=''[_0x4f591a('0x2a')](_0x56d8dc[_0x5d1c37['getDay']()],',\x20')[_0x4f591a('0x2a')](_0x46085f[_0x5d1c37[_0x4f591a('0x19')]()],'\x20')[_0x4f591a('0x2a')](_0x5cc970,',\x20')[_0x4f591a('0x2a')](_0x445b81)[_0x4f591a('0x2a')](_0x1a61ed(_0x345aef,_0x206905)),_0x6121e3=(_0x582964[_0x4f591a('0x5f')]()-_0x5d1c37[_0x4f591a('0x5f')]())/0x3e8,_0x460af3=Math[_0x4f591a('0x9')](_0x6121e3/0x3c),_0x262385=Math[_0x4f591a('0x9')](_0x6121e3/0xe10),_0x241235=Math[_0x4f591a('0x9')](_0x6121e3/0x15180),_0x851999=Math[_0x4f591a('0x9')](_0x6121e3/0x1e13380),_0x3c1a48='';if(_0x241235>0x1)_0x3c1a48=''[_0x4f591a('0x2a')](_0x5cc970,'\x20')['concat'](_0x46085f[_0x5d1c37[_0x4f591a('0x19')]()][_0x4f591a('0x72')](0x0,0x3)),_0x851999>0x1&&(_0x3c1a48=''['concat'](_0x3c1a48,'\x20')[_0x4f591a('0x2a')](_0x2ea1f7)),_0x3c1a48+=_0x1a61ed(_0x345aef,_0x206905);else{if(_0x262385>=0x1){var _0x4159c0=Math[_0x4f591a('0x70')](_0x262385);_0x3c1a48=0x1===_0x4159c0?_0x4f591a('0x7'):''[_0x4f591a('0x2a')](_0x4159c0,'\x20hours\x20ago');}else{if(_0x460af3>=0x1){var _0x23cf95=Math[_0x4f591a('0x70')](_0x460af3);_0x3c1a48=0x1===_0x23cf95?_0x4f591a('0x30'):''['concat'](_0x23cf95,_0x4f591a('0x6a'));}else _0x460af3<0x1&&(_0x3c1a48=_0x4f591a('0x45'));}}$(this)[_0x4f591a('0xd')](_0x3c1a48),$(this)[_0x4f591a('0x12')](_0x4f591a('0x37'),_0x186200);}catch(_0x2762b5){}});}}])&&_0x537369(_0xd290e9[_0x58a598('0x41')],_0x461688),_0x17aa91&&_0x537369(_0xd290e9,_0x17aa91),_0x526484;}();_0x4c4dba[_0x5166dc('0x3d')]=_0x3029a3;},{}],0x5:[function(_0x594e06,_0x420c06,_0x44f766){var _0x2940c0=_0x300e;'use strict';var _0xd1cf74=_0x2227cd(_0x594e06(_0x2940c0('0x1f'))),_0x2349f5=_0x2227cd(_0x594e06(_0x2940c0('0x2d'))),_0x5eba13=_0x2227cd(_0x594e06(_0x2940c0('0x23'))),_0x1a3c46=_0x2227cd(_0x594e06(_0x2940c0('0x74')));function _0x2227cd(_0x3dcb94){var _0x372f4d=_0x2940c0;return _0x3dcb94&&_0x3dcb94[_0x372f4d('0x48')]?_0x3dcb94:{'default':_0x3dcb94};}window[_0x2940c0('0x6b')]=_0x5eba13['default'],window[_0x2940c0('0x34')]=_0x1a3c46['default'],window[_0x2940c0('0x78')]=function(_0x151d95){var _0x5e29f7=_0x2940c0,_0x11dd3b=new _0x2349f5['default']();return _0x11dd3b[_0x5e29f7('0x77')](_0x151d95),_0x11dd3b;},window[_0x2940c0('0xa')]=function(_0x236ed1){var _0x2dbd5a=_0x2940c0,_0x3ebdbc=new _0xd1cf74['default']();return _0x3ebdbc[_0x2dbd5a('0x73')](_0x236ed1),_0x3ebdbc[_0x2dbd5a('0x29')](timeUtils),_0x3ebdbc;};},{'./Notifications':0x1,'./RequestCache':0x2,'./SocialShare':0x3,'./TimeUtils':0x4}]},{},[0x5]);
+(function(){function r(e,n,t){function o(i,f){if(!n[i]){if(!e[i]){var c="function"==typeof require&&require;if(!f&&c)return c(i,!0);if(u)return u(i,!0);var a=new Error("Cannot find module '"+i+"'");throw a.code="MODULE_NOT_FOUND",a}var p=n[i]={exports:{}};e[i][0].call(p.exports,function(r){var n=e[i][1][r];return o(n||r)},p,p.exports,r,e,n,t)}return n[i].exports}for(var u="function"==typeof require&&require,i=0;i<t.length;i++)o(t[i]);return o}return r})()({1:[function(require,module,exports){
+"use strict";
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports["default"] = void 0;
+
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } }
+
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); return Constructor; }
+
+/*
+ Copyright (c) 2018 [Glacies UG, Berlin, Germany] (http://glacies.de)
+ Developer: Thilina Hasantha (http://lk.linkedin.com/in/thilinah | https://github.com/thilinah)
+ */
+var NotificationManager = /*#__PURE__*/function () {
+  function NotificationManager() {
+    _classCallCheck(this, NotificationManager);
+
+    this.baseUrl = '';
+    this.templates = {};
+  }
+
+  _createClass(NotificationManager, [{
+    key: "setBaseUrl",
+    value: function setBaseUrl(url) {
+      this.baseUrl = url;
+    }
+  }, {
+    key: "setTemplates",
+    value: function setTemplates(data) {
+      this.templates = data;
+    }
+  }, {
+    key: "setTimeUtils",
+    value: function setTimeUtils(timeUtils) {
+      this.timeUtils = timeUtils;
+    }
+  }, {
+    key: "getNotifications",
+    value: function getNotifications(name, data) {
+      var that = this;
+      $.getJSON(this.baseUrl, {
+        a: 'getNotifications'
+      }, function (_data) {
+        if (_data.status === 'SUCCESS') {
+          that.renderNotifications(_data.data[1], _data.data[0]);
+        }
+      });
+    }
+  }, {
+    key: "clearPendingNotifications",
+    value: function clearPendingNotifications(name, data) {
+      var that = this;
+      $.getJSON(this.baseUrl, {
+        a: 'clearNotifications'
+      }, function (_data) {});
+    }
+  }, {
+    key: "renderNotifications",
+    value: function renderNotifications(notifications, unreadCount) {
+      if (notifications.length === 0) {
+        return;
+      }
+
+      var t = this.templates.notifications;
+
+      if (unreadCount > 0) {
+        t = t.replace('#_count_#', unreadCount);
+
+        if (unreadCount > 1) {
+          t = t.replace('#_header_#', "You have ".concat(unreadCount, " new notifications"));
+        } else {
+          t = t.replace('#_header_#', "You have ".concat(unreadCount, " new notification"));
+        }
+      } else {
+        t = t.replace('#_count_#', '');
+        t = t.replace('#_header_#', 'You have no new notifications');
+      }
+
+      var notificationStr = '';
+
+      for (var index in notifications) {
+        notificationStr += this.renderNotification(notifications[index]);
+      }
+
+      t = t.replace('#_notifications_#', notificationStr);
+      var $obj = $(t);
+
+      if (unreadCount === 0) {
+        $obj.find('.label-danger').remove();
+      }
+
+      $obj.attr('id', 'notifications');
+      var k = $('#notifications');
+      k.replaceWith($obj);
+      $('.navbar .menu').slimscroll({
+        height: '320px',
+        alwaysVisible: false,
+        size: '3px'
+      }).css('width', '100%');
+      this.timeUtils.convertToRelativeTime($('.notificationTime'));
+    }
+  }, {
+    key: "renderNotification",
+    value: function renderNotification(notification) {
+      var t = this.templates.notification;
+      t = t.replace('#_image_#', notification.image);
+
+      try {
+        var json = JSON.parse(notification.action);
+        t = t.replace('#_url_#', this.baseUrl.replace('service.php', '?') + json.url);
+      } catch (e) {
+        t = t.replace('#_url_#', '');
+      }
+
+      t = t.replace('#_time_#', notification.time);
+      t = t.replace('#_fromName_#', notification.type);
+      t = t.replace('#_message_#', this.getLineBreakString(notification.message, 27));
+      return t;
+    }
+  }, {
+    key: "getLineBreakString",
+    value: function getLineBreakString(str, len) {
+      var t = '';
+
+      try {
+        var arr = str.split(' ');
+        var count = 0;
+
+        for (var i = 0; i < arr.length; i++) {
+          count += arr[i].length + 1;
+
+          if (count > len) {
+            t += "".concat(arr[i], "<br/>");
+            count = 0;
+          } else {
+            t += "".concat(arr[i], " ");
+          }
+        }
+      } catch (e) {// Do nothing
+      }
+
+      return t;
+    }
+  }]);
+
+  return NotificationManager;
+}();
+
+var _default = NotificationManager;
+exports["default"] = _default;
+
+},{}],2:[function(require,module,exports){
+"use strict";
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports["default"] = void 0;
+
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } }
+
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); return Constructor; }
+
+/*
+ Copyright (c) 2018 [Glacies UG, Berlin, Germany] (http://glacies.de)
+ Developer: Thilina Hasantha (http://lk.linkedin.com/in/thilinah | https://github.com/thilinah)
+ */
+
+/**
+ * RequestCache
+ */
+var MemoryStorage = /*#__PURE__*/function () {
+  function MemoryStorage() {
+    _classCallCheck(this, MemoryStorage);
+
+    this.data = {};
+  }
+
+  _createClass(MemoryStorage, [{
+    key: "getItem",
+    value: function getItem(key) {
+      return this.data[key];
+    }
+  }, {
+    key: "setItem",
+    value: function setItem(key, data) {
+      this.data[key] = data;
+    }
+  }, {
+    key: "removeAllByPrefix",
+    value: function removeAllByPrefix(prefix) {
+      var keys = Object.keys(this.data);
+
+      for (var i = 0; i < keys.length; i++) {
+        if (keys[i].indexOf(prefix) > 0) {
+          delete this.data[keys[i]];
+        }
+      }
+    }
+  }]);
+
+  return MemoryStorage;
+}();
+
+var RequestCache = /*#__PURE__*/function () {
+  function RequestCache(storage) {
+    _classCallCheck(this, RequestCache);
+
+    if (!storage) {
+      this.storage = new MemoryStorage();
+    } else {
+      this.storage = storage;
+    }
+  }
+
+  _createClass(RequestCache, [{
+    key: "getKey",
+    value: function getKey(url, params) {
+      var key = "".concat(url, "|");
+
+      for (var index in params) {
+        key += "".concat(index, "=").concat(params[index], "|");
+      }
+
+      return key;
+    }
+    /*
+    invalidateTable(table) {
+      let key;
+      for (let i = 0; i < this.storage.length; i++) {
+        key = this.storage.key(i);
+        if (key.indexOf(`t=${table}`) > 0) {
+          this.storage.removeItem(key);
+        }
+      }
+    }
+    */
+
+  }, {
+    key: "invalidateTable",
+    value: function invalidateTable(table) {
+      this.storage.removeAllByPrefix("t=".concat(table));
+    }
+  }, {
+    key: "getData",
+    value: function getData(key) {
+      var data = this.storage.getItem(key);
+
+      if (!data) {
+        return null;
+      }
+
+      return data;
+    }
+  }, {
+    key: "setData",
+    value: function setData(key, data) {
+      if (data.status !== undefined && data.status != null && data.status !== 'SUCCESS') {
+        return null;
+      }
+
+      this.storage.setItem(key, data);
+      return data;
+    }
+  }]);
+
+  return RequestCache;
+}();
+
+var _default = RequestCache;
+exports["default"] = _default;
+
+},{}],3:[function(require,module,exports){
+"use strict";
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports["default"] = void 0;
+
+/* eslint-disable no-restricted-globals */
+
+/*
+   Copyright (c) 2018 [Glacies UG, Berlin, Germany] (http://glacies.de)
+ Developer: Thilina Hasantha (http://lk.linkedin.com/in/thilinah | https://github.com/thilinah)
+ */
+var SocialShare = {
+  facebook: function facebook(url) {
+    var w = 700;
+    var h = 500;
+    var left = screen.width / 2 - w / 2;
+    var top = screen.height / 2 - h / 2;
+    url = "https://www.facebook.com/sharer/sharer.php?u=".concat(encodeURIComponent(url));
+    window.open(url, 'Share on Facebook', "width=".concat(w, ",height=").concat(h, ",left=").concat(left, ",top=").concat(top));
+    return false;
+  },
+  google: function google(url) {
+    var w = 500;
+    var h = 500;
+    var left = screen.width / 2 - w / 2;
+    var top = screen.height / 2 - h / 2;
+    url = "https://plus.google.com/share?url=".concat(encodeURIComponent(url));
+    window.open(url, 'Share on Google', "width=".concat(w, ",height=").concat(h, ",left=").concat(left, ",top=").concat(top));
+    return false;
+  },
+  linkedin: function linkedin(url) {
+    var w = 500;
+    var h = 500;
+    var left = screen.width / 2 - w / 2;
+    var top = screen.height / 2 - h / 2;
+    url = "https://www.linkedin.com/cws/share?url=".concat(encodeURIComponent(url));
+    window.open(url, 'Share on Linked in', "width=".concat(w, ",height=").concat(h, ",left=").concat(left, ",top=").concat(top));
+    return false;
+  },
+  twitter: function twitter(url, msg) {
+    window.open("http://twitter.com/share?text=".concat(escape(msg), "&url=").concat(escape(url)), 'popup', 'width=550,height=260,scrollbars=yes,resizable=yes,toolbar=no,directories=no,location=no,menubar=no,status=no,left=200,top=200');
+    return false;
+  }
+};
+var _default = SocialShare;
+exports["default"] = _default;
+
+},{}],4:[function(require,module,exports){
+"use strict";
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports["default"] = void 0;
+
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } }
+
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); return Constructor; }
+
+/* eslint-disable camelcase,brace-style */
+
+/*
+ Copyright (c) 2018 [Glacies UG, Berlin, Germany] (http://glacies.de)
+ Developer: Thilina Hasantha (http://lk.linkedin.com/in/thilinah | https://github.com/thilinah)
+ */
+var TimeUtils = /*#__PURE__*/function () {
+  function TimeUtils() {
+    _classCallCheck(this, TimeUtils);
+  }
+
+  _createClass(TimeUtils, [{
+    key: "setServerGMToffset",
+    value: function setServerGMToffset(serverGMToffset) {
+      this.serverGMToffset = serverGMToffset;
+    }
+  }, {
+    key: "getMySQLFormatDate",
+    value: function getMySQLFormatDate(date) {
+      var format = function format(val) {
+        if (val < 10) {
+          return "0".concat(val);
+        }
+
+        return val;
+      };
+
+      return "".concat(date.getUTCFullYear(), "-").concat(format(date.getUTCMonth() + 1), "-").concat(format(date.getUTCDate()));
+    }
+  }, {
+    key: "convertToRelativeTime",
+    value: function convertToRelativeTime(selector) {
+      var that = this;
+
+      var getAmPmTime = function getAmPmTime(curHour, curMin) {
+        var amPm = 'am';
+        var amPmHour = curHour;
+
+        if (amPmHour >= 12) {
+          amPm = 'pm';
+
+          if (amPmHour > 12) {
+            amPmHour -= 12;
+          }
+        }
+
+        var prefixCurMin = '';
+
+        if (curMin < 10) {
+          prefixCurMin = '0';
+        }
+
+        var prefixCurHour = '';
+
+        if (curHour === 0) {
+          prefixCurHour = '0';
+        }
+
+        return " at ".concat(prefixCurHour).concat(amPmHour, ":").concat(prefixCurMin).concat(curMin).concat(amPm);
+      };
+
+      var getBrowserTimeZone = function getBrowserTimeZone() {
+        var current_date = new Date();
+        var gmt_offset = current_date.getTimezoneOffset() / 60;
+        return -gmt_offset;
+      };
+
+      var curDate = new Date();
+      var months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+      var days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+      var timezoneDiff = this.serverGMToffset - getBrowserTimeZone();
+      var timezoneTimeDiff = timezoneDiff * 60 * 60 * 1000;
+      selector.each(function () {
+        try {
+          var thisValue = $(this).html(); // Split value into date and time
+
+          var thisValueArray = thisValue.split(' ');
+          var thisValueDate = thisValueArray[0];
+          var thisValueTime = thisValueArray[1]; // Split date into components
+
+          var thisValueDateArray = thisValueDate.split('-');
+          var curYear = thisValueDateArray[0];
+          var curMonth = thisValueDateArray[1] - 1;
+          var curDay = thisValueDateArray[2]; // Split time into components
+
+          var thisValueTimeArray = thisValueTime.split(':');
+          var curHour = thisValueTimeArray[0];
+          var curMin = thisValueTimeArray[1];
+          var curSec = thisValueTimeArray[2]; // Create this date
+
+          var thisDate = new Date(curYear, curMonth, curDay, curHour, curMin, curSec);
+          var thisTime = thisDate.getTime();
+          var tzDate = new Date(thisTime - timezoneTimeDiff); // var tzDay = tzDate.getDay();//getDay will return the day of the week not the month
+          // var tzDay = tzDate.getUTCDate(); //getUTCDate will return the day of the month
+
+          var tzDay = tzDate.toString('d'); //
+
+          var tzYear = tzDate.getFullYear();
+          var tzHour = tzDate.getHours();
+          var tzMin = tzDate.getMinutes(); // Create the full date
+          // var fullDate = days[tzDate.getDay()] + ", " + months[tzDate.getMonth()] + " " + tzDay + ", " + tzYear + getAmPmTime(tzHour, tzMin);
+
+          var fullDate = "".concat(days[tzDate.getDay()], ", ").concat(months[tzDate.getMonth()], " ").concat(tzDay, ", ").concat(tzYear).concat(getAmPmTime(tzHour, tzMin)); // Get the time different
+
+          var timeDiff = (curDate.getTime() - tzDate.getTime()) / 1000;
+          var minDiff = Math.abs(timeDiff / 60);
+          var hourDiff = Math.abs(timeDiff / (60 * 60));
+          var dayDiff = Math.abs(timeDiff / (60 * 60 * 24));
+          var yearDiff = Math.abs(timeDiff / (60 * 60 * 24 * 365)); // If more than a day old, display the month, day and time (and year, if applicable)
+
+          var fbDate = '';
+
+          if (dayDiff > 1) {
+            // fbDate = curDay + " " + months[tzDate.getMonth()].substring(0,3);
+            fbDate = "".concat(tzDay, " ").concat(months[tzDate.getMonth()].substring(0, 3)); // Add the year, if applicable
+
+            if (yearDiff > 1) {
+              fbDate = "".concat(fbDate, " ").concat(curYear);
+            } // Add the time
+
+
+            fbDate += getAmPmTime(tzHour, tzMin);
+          } // Less than a day old, and more than an hour old
+          else if (hourDiff >= 1) {
+              var roundedHour = Math.round(hourDiff);
+              if (roundedHour === 1) fbDate = 'about an hour ago';else fbDate = "".concat(roundedHour, " hours ago");
+            } // Less than an hour, and more than a minute
+            else if (minDiff >= 1) {
+                var roundedMin = Math.round(minDiff);
+                if (roundedMin === 1) fbDate = 'about a minute ago';else fbDate = "".concat(roundedMin, " minutes ago");
+              } // Less than a minute
+              else if (minDiff < 1) {
+                  fbDate = 'less than a minute ago';
+                } // Update this element
+
+
+          $(this).html(fbDate);
+          $(this).attr('title', fullDate);
+        } catch (e) {// Do nothing
+        }
+      });
+    }
+  }]);
+
+  return TimeUtils;
+}();
+
+var _default = TimeUtils;
+exports["default"] = _default;
+
+},{}],5:[function(require,module,exports){
+"use strict";
+
+var _Notifications = _interopRequireDefault(require("./Notifications"));
+
+var _TimeUtils = _interopRequireDefault(require("./TimeUtils"));
+
+var _RequestCache = _interopRequireDefault(require("./RequestCache"));
+
+var _SocialShare = _interopRequireDefault(require("./SocialShare"));
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
+
+/* global timeUtils */
+
+/*
+   Copyright (c) 2018 [Glacies UG, Berlin, Germany] (http://glacies.de)
+ Developer: Thilina Hasantha (http://lk.linkedin.com/in/thilinah | https://github.com/thilinah)
+ */
+window.RequestCache = _RequestCache["default"];
+window.SocialShare = _SocialShare["default"];
+
+window.setupTimeUtils = function (diffHoursBetweenServerTimezoneWithGMT) {
+  var timeUtils = new _TimeUtils["default"]();
+  timeUtils.setServerGMToffset(diffHoursBetweenServerTimezoneWithGMT);
+  return timeUtils;
+};
+
+window.setupNotifications = function (baseUrl) {
+  var notificationManager = new _Notifications["default"]();
+  notificationManager.setBaseUrl(baseUrl);
+  notificationManager.setTimeUtils(timeUtils);
+  return notificationManager;
+};
+
+},{"./Notifications":1,"./RequestCache":2,"./SocialShare":3,"./TimeUtils":4}]},{},[5])
+
+//# sourceMappingURL=common.js.map

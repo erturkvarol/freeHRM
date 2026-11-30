@@ -1,1 +1,259 @@
-var _0x1a47=['web/components/css/user-view-switch.css','handleChange','code','./css/user-view-switch.css','this\x20hasn\x27t\x20been\x20initialised\x20-\x20super()\x20hasn\x27t\x20been\x20called','head','?g=admin&n=dashboard&m=admin_Admin','call','100%','createTextNode','bottom','UserViewSwitch','MODULE_NOT_FOUND','innerHTML','props','showUserViewSwitch','firstChild','link','#f39c05','href','default','object','Employee\x20View','setItem','type','construct','nextSibling','Admin','hide','setPrototypeOf','.skeletonTabs','handleViewChange','.skeletonSideMenu','userLevel','insertAt','Component','Manager\x20View','[id^=\x22menu_module_\x22]','Admin\x20View','symbol','Invalid\x20value\x20for\x20parameter\x20\x27insertAt\x27.\x20Must\x20be\x20\x27top\x27\x20or\x20\x27bottom\x27.','user','getElementsByTagName','styleSheet','key','setState','componentDidMount','#UserViewSwitch\x20\x20button\x20{\x0a\x20\x20background-color:\x20#4E545C\x20!important;\x0a\x20\x20/*\x20Custom\x20handle\x20color\x20*/\x0a}\x0a#UserViewSwitch\x20\x20.ant-switch-inner-checked\x20{\x0a\x20\x20font-size:\x2014px\x20!important;\x0a\x20\x20font-weight:\x20400\x20!important;\x0a}\x0a#UserViewSwitch\x20\x20.ant-switch-inner-unchecked\x20{\x0a\x20\x20font-size:\x2014px\x20!important;\x0a\x20\x20font-weight:\x20400\x20!important;\x0a}\x0a','getItem','stylesheet','concat','show','location','setAttribute','__esModule','cssText','Cannot\x20find\x20module\x20\x27','appendChild','?g=modules&n=dashboard&m=module_Personal_Information','react-dom','sham','undefined','antd','toString','__proto__','create','[id^=\x22menu_admin_\x22]','render','enumerable','length','custom-switch','rel','configurable','sheet','defineProperty','state','browserify-css','constructor','react','data-','style','admin','0\x2016px','../components/UserViewSwitch','ConfigProvider','user-view','.sidebar','createElement','exports','Switch','prototype','componentDidUpdate','.skeletonContent','Manager','function','getPrototypeOf','text/css','push','createStyle'];(function(_0x41d995,_0x1a4745){var _0x51b337=function(_0x1df310){while(--_0x1df310){_0x41d995['push'](_0x41d995['shift']());}};_0x51b337(++_0x1a4745);}(_0x1a47,0x69));var _0x51b3=function(_0x41d995,_0x1a4745){_0x41d995=_0x41d995-0x0;var _0x51b337=_0x1a47[_0x41d995];return _0x51b337;};var _0x157496=_0x51b3;!function e(_0x1df310,_0x390122,_0x45281c){var _0x4dfcf8=_0x51b3;function _0x5c0518(_0x297bef,_0x1c5232){var _0x16d46c=_0x51b3;if(!_0x390122[_0x297bef]){if(!_0x1df310[_0x297bef]){var _0x53477a=_0x16d46c('0x58')==typeof require&&require;if(!_0x1c5232&&_0x53477a)return _0x53477a(_0x297bef,!0x0);if(_0x6f28b1)return _0x6f28b1(_0x297bef,!0x0);var _0x705b73=new Error(_0x16d46c('0x32')+_0x297bef+'\x27');throw _0x705b73[_0x16d46c('0x5f')]=_0x16d46c('0x6'),_0x705b73;}var _0x952da0=_0x390122[_0x297bef]={'exports':{}};_0x1df310[_0x297bef][0x0][_0x16d46c('0x1')](_0x952da0[_0x16d46c('0x52')],function(_0x27c459){return _0x5c0518(_0x1df310[_0x297bef][0x1][_0x27c459]||_0x27c459);},_0x952da0,_0x952da0[_0x16d46c('0x52')],e,_0x1df310,_0x390122,_0x45281c);}return _0x390122[_0x297bef][_0x16d46c('0x52')];}for(var _0x6f28b1=_0x4dfcf8('0x58')==typeof require&&require,_0x2806a0=0x0;_0x2806a0<_0x45281c['length'];_0x2806a0++)_0x5c0518(_0x45281c[_0x2806a0]);return _0x5c0518;}({0x1:[function(_0xcf3a0c,_0x304cea,_0x3f5cf5){var _0x3ad24a=_0x51b3;'use strict';var _0x41b206=[],_0x3ad784=function(_0x11393f,_0x799b08){var _0xaf3ca5=_0x51b3,_0x250845=document[_0xaf3ca5('0x62')]||document['getElementsByTagName'](_0xaf3ca5('0x62'))[0x0],_0x3de900=_0x41b206[_0x41b206[_0xaf3ca5('0x3f')]-0x1];if((_0x799b08=_0x799b08||{})['insertAt']=_0x799b08['insertAt']||_0xaf3ca5('0x4'),'top'===_0x799b08[_0xaf3ca5('0x1c')])_0x3de900?_0x3de900[_0xaf3ca5('0x14')]?_0x250845['insertBefore'](_0x11393f,_0x3de900[_0xaf3ca5('0x14')]):_0x250845[_0xaf3ca5('0x33')](_0x11393f):_0x250845['insertBefore'](_0x11393f,_0x250845[_0xaf3ca5('0xa')]),_0x41b206[_0xaf3ca5('0x5b')](_0x11393f);else{if(_0xaf3ca5('0x4')!==_0x799b08[_0xaf3ca5('0x1c')])throw new Error(_0xaf3ca5('0x22'));_0x250845[_0xaf3ca5('0x33')](_0x11393f);}};_0x304cea[_0x3ad24a('0x52')]={'createLink':function(_0x2a371a,_0x42cc70){var _0x472f10=_0x3ad24a,_0x41ae60=document[_0x472f10('0x62')]||document[_0x472f10('0x24')](_0x472f10('0x62'))[0x0],_0x3af2b8=document[_0x472f10('0x51')](_0x472f10('0xb'));for(var _0x77544a in(_0x3af2b8[_0x472f10('0xd')]=_0x2a371a,_0x3af2b8[_0x472f10('0x41')]=_0x472f10('0x2b'),_0x42cc70))if(_0x42cc70['hasOwnProperty'](_0x77544a)){var _0x2a3d6f=_0x42cc70[_0x77544a];_0x3af2b8[_0x472f10('0x2f')](_0x472f10('0x49')+_0x77544a,_0x2a3d6f);}_0x41ae60['appendChild'](_0x3af2b8);},'createStyle':function(_0x552146,_0x55cef6,_0x383902){var _0x4bc6dd=_0x3ad24a;_0x383902=_0x383902||{};var _0x50f5fe=document[_0x4bc6dd('0x51')](_0x4bc6dd('0x4a'));for(var _0x4fa898 in(_0x50f5fe[_0x4bc6dd('0x12')]=_0x4bc6dd('0x5a'),_0x55cef6))if(_0x55cef6['hasOwnProperty'](_0x4fa898)){var _0x1b54e1=_0x55cef6[_0x4fa898];_0x50f5fe[_0x4bc6dd('0x2f')](_0x4bc6dd('0x49')+_0x4fa898,_0x1b54e1);}_0x50f5fe[_0x4bc6dd('0x43')]?(_0x50f5fe[_0x4bc6dd('0x7')]=_0x552146,_0x50f5fe[_0x4bc6dd('0x43')][_0x4bc6dd('0x31')]=_0x552146,_0x3ad784(_0x50f5fe,{'insertAt':_0x383902['insertAt']})):_0x50f5fe[_0x4bc6dd('0x25')]?(_0x3ad784(_0x50f5fe,{'insertAt':_0x383902[_0x4bc6dd('0x1c')]}),_0x50f5fe[_0x4bc6dd('0x25')][_0x4bc6dd('0x31')]=_0x552146):(_0x50f5fe['appendChild'](document[_0x4bc6dd('0x3')](_0x552146)),_0x3ad784(_0x50f5fe,{'insertAt':_0x383902[_0x4bc6dd('0x1c')]}));}};},{}],0x2:[function(_0x153723,_0x4d4b76,_0x304c30){var _0x23f0fa=_0x51b3;'use strict';var _0x296428=_0x59b957(_0x153723(_0x23f0fa('0x48'))),_0x1c6dc7=_0x59b957(_0x153723(_0x23f0fa('0x35'))),_0x475ffb=_0x59b957(_0x153723(_0x23f0fa('0x4d')));function _0x59b957(_0x1ad862){var _0x5b9f37=_0x23f0fa;return _0x1ad862&&_0x1ad862[_0x5b9f37('0x30')]?_0x1ad862:{'default':_0x1ad862};}window[_0x23f0fa('0x19')]=function(_0x8e121b,_0x448086){var _0x343a8c=_0x23f0fa;if(_0x343a8c('0x15')!==_0x448086&&'Manager'!==_0x448086)return $(_0x343a8c('0x1a'))[_0x343a8c('0x16')](),$(_0x343a8c('0x56'))[_0x343a8c('0x16')](),$('.skeletonTabs')['hide'](),void $('.sidebar')[_0x343a8c('0x2d')]();null==_0x8e121b&&(_0x8e121b=_0x343a8c('0x23')===localStorage[_0x343a8c('0x2a')]('user-view')?_0x343a8c('0x23'):_0x343a8c('0x4b')),_0x343a8c('0x4b')===_0x8e121b?($('[id^=\x22menu_module_\x22]')[_0x343a8c('0x16')](),$(_0x343a8c('0x3c'))[_0x343a8c('0x2d')]()):($(_0x343a8c('0x1f'))[_0x343a8c('0x2d')](),$('[id^=\x22menu_admin_\x22]')['hide']()),$(_0x343a8c('0x1a'))[_0x343a8c('0x16')](),$(_0x343a8c('0x56'))[_0x343a8c('0x16')](),$(_0x343a8c('0x18'))['hide'](),$(_0x343a8c('0x50'))[_0x343a8c('0x2d')]();},window[_0x23f0fa('0x9')]=function(_0x264d0d){var _0x45d766=_0x23f0fa;_0x45d766('0x15')!==_0x264d0d&&_0x45d766('0x57')!==_0x264d0d||_0x1c6dc7[_0x45d766('0xe')][_0x45d766('0x3d')](_0x296428[_0x45d766('0xe')][_0x45d766('0x51')](_0x475ffb['default'],{'userLevel':_0x264d0d}),document['getElementById'](_0x45d766('0x5')));};},{'../components/UserViewSwitch':0x3,'react':_0x157496('0x48'),'react-dom':'react-dom'}],0x3:[function(_0xedc6ba,_0x1b0bbe,_0x33e632){var _0x44a9da=_0x157496;'use strict';Object[_0x44a9da('0x44')](_0x33e632,_0x44a9da('0x30'),{'value':!0x0}),_0x33e632[_0x44a9da('0xe')]=void 0x0;var _0x3b67e4,_0x22e72f=(_0x3b67e4=_0xedc6ba(_0x44a9da('0x48')))&&_0x3b67e4[_0x44a9da('0x30')]?_0x3b67e4:{'default':_0x3b67e4},_0x2ff0d7=_0xedc6ba('antd');function _0x567b05(_0x655f8e){var _0xd5562e=_0x44a9da;return(_0x567b05=_0xd5562e('0x58')==typeof Symbol&&_0xd5562e('0x21')==typeof Symbol['iterator']?function(_0x177013){return typeof _0x177013;}:function(_0x2b69c9){var _0x110b14=_0xd5562e;return _0x2b69c9&&_0x110b14('0x58')==typeof Symbol&&_0x2b69c9['constructor']===Symbol&&_0x2b69c9!==Symbol['prototype']?_0x110b14('0x21'):typeof _0x2b69c9;})(_0x655f8e);}function _0x13c2b2(_0x3e59d6,_0x409957){var _0x5b3b19=_0x44a9da;for(var _0x5fd8cd=0x0;_0x5fd8cd<_0x409957[_0x5b3b19('0x3f')];_0x5fd8cd++){var _0x5771f4=_0x409957[_0x5fd8cd];_0x5771f4['enumerable']=_0x5771f4[_0x5b3b19('0x3e')]||!0x1,_0x5771f4[_0x5b3b19('0x42')]=!0x0,'value'in _0x5771f4&&(_0x5771f4['writable']=!0x0),Object['defineProperty'](_0x3e59d6,_0x5771f4[_0x5b3b19('0x26')],_0x5771f4);}}function _0x1f13f4(_0x21ac79,_0x2476af){var _0x5c920c=_0x44a9da;return!_0x2476af||_0x5c920c('0xf')!==_0x567b05(_0x2476af)&&_0x5c920c('0x58')!=typeof _0x2476af?function(_0x4a4ffd){var _0x18b806=_0x5c920c;if(void 0x0===_0x4a4ffd)throw new ReferenceError(_0x18b806('0x61'));return _0x4a4ffd;}(_0x21ac79):_0x2476af;}function _0x526250(){var _0x1f387b=_0x44a9da;if(_0x1f387b('0x37')==typeof Reflect||!Reflect[_0x1f387b('0x13')])return!0x1;if(Reflect[_0x1f387b('0x13')][_0x1f387b('0x36')])return!0x1;if(_0x1f387b('0x58')==typeof Proxy)return!0x0;try{return Date['prototype'][_0x1f387b('0x39')][_0x1f387b('0x1')](Reflect['construct'](Date,[],function(){})),!0x0;}catch(_0x505b18){return!0x1;}}function _0x2abcbb(_0x492b75){var _0x4776cc=_0x44a9da;return(_0x2abcbb=Object[_0x4776cc('0x17')]?Object[_0x4776cc('0x59')]:function(_0x58c724){var _0x43456c=_0x4776cc;return _0x58c724[_0x43456c('0x3a')]||Object[_0x43456c('0x59')](_0x58c724);})(_0x492b75);}function _0x222043(_0x51b5e5,_0x3594da){var _0x28b9a1=_0x44a9da;return(_0x222043=Object[_0x28b9a1('0x17')]||function(_0x32e106,_0x240f20){var _0xc4bec3=_0x28b9a1;return _0x32e106[_0xc4bec3('0x3a')]=_0x240f20,_0x32e106;})(_0x51b5e5,_0x3594da);}_0xedc6ba(_0x44a9da('0x60'));var _0x41c5dc=function(_0x3a78f9){var _0x5394a1=_0x44a9da;!function(_0x2c6727,_0x161ae6){var _0x498597=_0x51b3;if(_0x498597('0x58')!=typeof _0x161ae6&&null!==_0x161ae6)throw new TypeError('Super\x20expression\x20must\x20either\x20be\x20null\x20or\x20a\x20function');_0x2c6727[_0x498597('0x54')]=Object[_0x498597('0x3b')](_0x161ae6&&_0x161ae6[_0x498597('0x54')],{'constructor':{'value':_0x2c6727,'writable':!0x0,'configurable':!0x0}}),_0x161ae6&&_0x222043(_0x2c6727,_0x161ae6);}(_0x4a5603,_0x3a78f9);var _0x3c5bcf,_0x449b9c,_0x392db5,_0x1e5d1e,_0x1cf2e2=(_0x3c5bcf=_0x4a5603,function(){var _0x4b633c=_0x51b3,_0x2fad61,_0x4ae94b=_0x2abcbb(_0x3c5bcf);if(_0x526250()){var _0x4ae47a=_0x2abcbb(this)[_0x4b633c('0x47')];_0x2fad61=Reflect[_0x4b633c('0x13')](_0x4ae94b,arguments,_0x4ae47a);}else _0x2fad61=_0x4ae94b['apply'](this,arguments);return _0x1f13f4(this,_0x2fad61);});function _0x4a5603(_0x27529c){var _0x582863=_0x51b3,_0x6f39ef;return function(_0x2f7edc,_0x5bdce9){if(!(_0x2f7edc instanceof _0x5bdce9))throw new TypeError('Cannot\x20call\x20a\x20class\x20as\x20a\x20function');}(this,_0x4a5603),(_0x6f39ef=_0x1cf2e2['call'](this,_0x27529c))[_0x582863('0x45')]={'view':_0x582863('0x23')===localStorage[_0x582863('0x2a')](_0x582863('0x4f'))?_0x582863('0x23'):_0x582863('0x4b')},_0x6f39ef;}return _0x449b9c=_0x4a5603,(_0x392db5=[{'key':_0x5394a1('0x28'),'value':function(){}},{'key':_0x5394a1('0x55'),'value':function(_0x2286d4,_0x1f9db8,_0x2a9f54){}},{'key':_0x5394a1('0x5e'),'value':function(_0x207d8e){var _0x2a5eb2=_0x5394a1,_0x4c811a=_0x207d8e?_0x2a5eb2('0x4b'):_0x2a5eb2('0x23');localStorage[_0x2a5eb2('0x11')]('user-view',_0x4c811a),this[_0x2a5eb2('0x27')]({'view':_0x4c811a}),_0x2a5eb2('0x23')===_0x4c811a||_0x2a5eb2('0x57')===this[_0x2a5eb2('0x8')][_0x2a5eb2('0x1b')]?window[_0x2a5eb2('0x2e')]=''[_0x2a5eb2('0x2c')](CLIENT_BASE_URL,_0x2a5eb2('0x34')):'Admin'===this[_0x2a5eb2('0x8')][_0x2a5eb2('0x1b')]&&(window[_0x2a5eb2('0x2e')]=''[_0x2a5eb2('0x2c')](CLIENT_BASE_URL,_0x2a5eb2('0x0')));}},{'key':_0x5394a1('0x3d'),'value':function(){var _0x2186fe=_0x5394a1,_0x2cc779=this;return _0x22e72f[_0x2186fe('0xe')]['createElement'](_0x2ff0d7[_0x2186fe('0x4e')],{'theme':{'components':{'Switch':{'handleSize':0x1b,'trackHeight':0x1e,'borderRadius':0x2,'backgroundColor':_0x2186fe('0xc')}}}},_0x22e72f['default'][_0x2186fe('0x51')](_0x2ff0d7[_0x2186fe('0x53')],{'className':_0x2186fe('0x40'),'checkedChildren':'Admin'===this[_0x2186fe('0x8')]['userLevel']?_0x2186fe('0x20'):_0x2186fe('0x1e'),'unCheckedChildren':_0x2186fe('0x10'),'defaultChecked':!0x0,'style':{'padding':_0x2186fe('0x4c'),'width':_0x2186fe('0x2'),'borderRadius':0x0,'fontSize':0x12},'checked':_0x2186fe('0x4b')===this['state']['view'],'onChange':function(_0x4cdefc){var _0x496bc=_0x2186fe;return _0x2cc779[_0x496bc('0x5e')](_0x4cdefc);}}));}}])&&_0x13c2b2(_0x449b9c['prototype'],_0x392db5),_0x1e5d1e&&_0x13c2b2(_0x449b9c,_0x1e5d1e),_0x4a5603;}(_0x22e72f[_0x44a9da('0xe')][_0x44a9da('0x1d')]);_0x33e632[_0x44a9da('0xe')]=_0x41c5dc;},{'./css/user-view-switch.css':0x4,'antd':_0x157496('0x38'),'react':_0x157496('0x48')}],0x4:[function(_0x76f9e8,_0x3f7116,_0x348c26){var _0x5d71a4=_0x157496,_0xba82d=_0x5d71a4('0x29');_0x76f9e8(_0x5d71a4('0x46'))[_0x5d71a4('0x5c')](_0xba82d,{'href':_0x5d71a4('0x5d')},{'insertAt':'bottom'}),_0x3f7116['exports']=_0xba82d;},{'browserify-css':0x1}]},{},[0x2]);
+(function(){function r(e,n,t){function o(i,f){if(!n[i]){if(!e[i]){var c="function"==typeof require&&require;if(!f&&c)return c(i,!0);if(u)return u(i,!0);var a=new Error("Cannot find module '"+i+"'");throw a.code="MODULE_NOT_FOUND",a}var p=n[i]={exports:{}};e[i][0].call(p.exports,function(r){var n=e[i][1][r];return o(n||r)},p,p.exports,r,e,n,t)}return n[i].exports}for(var u="function"==typeof require&&require,i=0;i<t.length;i++)o(t[i]);return o}return r})()({1:[function(require,module,exports){
+'use strict';
+// For more information about browser field, check out the browser field at https://github.com/substack/browserify-handbook#browser-field.
+
+var styleElementsInsertedAtTop = [];
+
+var insertStyleElement = function(styleElement, options) {
+    var head = document.head || document.getElementsByTagName('head')[0];
+    var lastStyleElementInsertedAtTop = styleElementsInsertedAtTop[styleElementsInsertedAtTop.length - 1];
+
+    options = options || {};
+    options.insertAt = options.insertAt || 'bottom';
+
+    if (options.insertAt === 'top') {
+        if (!lastStyleElementInsertedAtTop) {
+            head.insertBefore(styleElement, head.firstChild);
+        } else if (lastStyleElementInsertedAtTop.nextSibling) {
+            head.insertBefore(styleElement, lastStyleElementInsertedAtTop.nextSibling);
+        } else {
+            head.appendChild(styleElement);
+        }
+        styleElementsInsertedAtTop.push(styleElement);
+    } else if (options.insertAt === 'bottom') {
+        head.appendChild(styleElement);
+    } else {
+        throw new Error('Invalid value for parameter \'insertAt\'. Must be \'top\' or \'bottom\'.');
+    }
+};
+
+module.exports = {
+    // Create a <link> tag with optional data attributes
+    createLink: function(href, attributes) {
+        var head = document.head || document.getElementsByTagName('head')[0];
+        var link = document.createElement('link');
+
+        link.href = href;
+        link.rel = 'stylesheet';
+
+        for (var key in attributes) {
+            if ( ! attributes.hasOwnProperty(key)) {
+                continue;
+            }
+            var value = attributes[key];
+            link.setAttribute('data-' + key, value);
+        }
+
+        head.appendChild(link);
+    },
+    // Create a <style> tag with optional data attributes
+    createStyle: function(cssText, attributes, extraOptions) {
+        extraOptions = extraOptions || {};
+
+        var style = document.createElement('style');
+        style.type = 'text/css';
+
+        for (var key in attributes) {
+            if ( ! attributes.hasOwnProperty(key)) {
+                continue;
+            }
+            var value = attributes[key];
+            style.setAttribute('data-' + key, value);
+        }
+
+        if (style.sheet) { // for jsdom and IE9+
+            style.innerHTML = cssText;
+            style.sheet.cssText = cssText;
+            insertStyleElement(style, { insertAt: extraOptions.insertAt });
+        } else if (style.styleSheet) { // for IE8 and below
+            insertStyleElement(style, { insertAt: extraOptions.insertAt });
+            style.styleSheet.cssText = cssText;
+        } else { // for Chrome, Firefox, and Safari
+            style.appendChild(document.createTextNode(cssText));
+            insertStyleElement(style, { insertAt: extraOptions.insertAt });
+        }
+    }
+};
+
+},{}],2:[function(require,module,exports){
+"use strict";
+
+var _react = _interopRequireDefault(require("react"));
+
+var _reactDom = _interopRequireDefault(require("react-dom"));
+
+var _UserViewSwitch = _interopRequireDefault(require("../components/UserViewSwitch"));
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
+
+window.handleViewChange = function (view, userLevel) {
+  if (userLevel !== 'Admin' && userLevel !== 'Manager') {
+    $('.skeletonSideMenu').hide();
+    $('.skeletonContent').hide();
+    $('.skeletonTabs').hide();
+    $('.sidebar').show();
+    return;
+  }
+
+  if (view == null) {
+    view = localStorage.getItem('user-view') === 'user' ? 'user' : 'admin';
+  } // Data-driven, drift-proof: hide ALL admin menu groups in Employee view and ALL
+  // user menu groups in Admin view, by id prefix. The previous version hid a
+  // hardcoded list of group ids, which drifted — e.g. #menu_admin_Marketplace was
+  // never added, so the admin-only Marketplace leaked into Employee view. Using a
+  // prefix selector means any current/future group is handled automatically.
+  // (Admin menu groups render as #menu_admin_*, user groups as #menu_module_*.)
+
+
+  if (view === 'admin') {
+    $('[id^="menu_module_"]').hide();
+    $('[id^="menu_admin_"]').show();
+  } else {
+    $('[id^="menu_module_"]').show();
+    $('[id^="menu_admin_"]').hide();
+  }
+
+  $('.skeletonSideMenu').hide();
+  $('.skeletonContent').hide();
+  $('.skeletonTabs').hide();
+  $('.sidebar').show();
+};
+
+window.showUserViewSwitch = function (userLevel) {
+  if (userLevel !== 'Admin' && userLevel !== 'Manager') {
+    return;
+  }
+
+  _reactDom["default"].render( /*#__PURE__*/_react["default"].createElement(_UserViewSwitch["default"], {
+    userLevel: userLevel
+  }), document.getElementById('UserViewSwitch'));
+};
+
+},{"../components/UserViewSwitch":3,"react":"react","react-dom":"react-dom"}],3:[function(require,module,exports){
+"use strict";
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports["default"] = void 0;
+
+var _react = _interopRequireDefault(require("react"));
+
+var _antd = require("antd");
+
+require("./css/user-view-switch.css");
+
+function _interopRequireDefault(obj) { return obj && obj.__esModule ? obj : { "default": obj }; }
+
+function _typeof(obj) { "@babel/helpers - typeof"; if (typeof Symbol === "function" && typeof Symbol.iterator === "symbol") { _typeof = function _typeof(obj) { return typeof obj; }; } else { _typeof = function _typeof(obj) { return obj && typeof Symbol === "function" && obj.constructor === Symbol && obj !== Symbol.prototype ? "symbol" : typeof obj; }; } return _typeof(obj); }
+
+function _classCallCheck(instance, Constructor) { if (!(instance instanceof Constructor)) { throw new TypeError("Cannot call a class as a function"); } }
+
+function _defineProperties(target, props) { for (var i = 0; i < props.length; i++) { var descriptor = props[i]; descriptor.enumerable = descriptor.enumerable || false; descriptor.configurable = true; if ("value" in descriptor) descriptor.writable = true; Object.defineProperty(target, descriptor.key, descriptor); } }
+
+function _createClass(Constructor, protoProps, staticProps) { if (protoProps) _defineProperties(Constructor.prototype, protoProps); if (staticProps) _defineProperties(Constructor, staticProps); return Constructor; }
+
+function _createSuper(Derived) { return function () { var Super = _getPrototypeOf(Derived), result; if (_isNativeReflectConstruct()) { var NewTarget = _getPrototypeOf(this).constructor; result = Reflect.construct(Super, arguments, NewTarget); } else { result = Super.apply(this, arguments); } return _possibleConstructorReturn(this, result); }; }
+
+function _possibleConstructorReturn(self, call) { if (call && (_typeof(call) === "object" || typeof call === "function")) { return call; } return _assertThisInitialized(self); }
+
+function _assertThisInitialized(self) { if (self === void 0) { throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); } return self; }
+
+function _isNativeReflectConstruct() { if (typeof Reflect === "undefined" || !Reflect.construct) return false; if (Reflect.construct.sham) return false; if (typeof Proxy === "function") return true; try { Date.prototype.toString.call(Reflect.construct(Date, [], function () {})); return true; } catch (e) { return false; } }
+
+function _getPrototypeOf(o) { _getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf : function _getPrototypeOf(o) { return o.__proto__ || Object.getPrototypeOf(o); }; return _getPrototypeOf(o); }
+
+function _inherits(subClass, superClass) { if (typeof superClass !== "function" && superClass !== null) { throw new TypeError("Super expression must either be null or a function"); } subClass.prototype = Object.create(superClass && superClass.prototype, { constructor: { value: subClass, writable: true, configurable: true } }); if (superClass) _setPrototypeOf(subClass, superClass); }
+
+function _setPrototypeOf(o, p) { _setPrototypeOf = Object.setPrototypeOf || function _setPrototypeOf(o, p) { o.__proto__ = p; return o; }; return _setPrototypeOf(o, p); }
+
+var UserViewSwitch = /*#__PURE__*/function (_React$Component) {
+  _inherits(UserViewSwitch, _React$Component);
+
+  var _super = _createSuper(UserViewSwitch);
+
+  function UserViewSwitch(props) {
+    var _this;
+
+    _classCallCheck(this, UserViewSwitch);
+
+    _this = _super.call(this, props);
+    _this.state = {
+      view: localStorage.getItem('user-view') === 'user' ? 'user' : 'admin'
+    };
+    return _this;
+  }
+
+  _createClass(UserViewSwitch, [{
+    key: "componentDidMount",
+    value: function componentDidMount() {}
+  }, {
+    key: "componentDidUpdate",
+    value: function componentDidUpdate(prevProps, prevState, snapshot) {}
+  }, {
+    key: "handleChange",
+    value: function handleChange(value) {
+      var view = value ? 'admin' : 'user';
+      localStorage.setItem('user-view', view);
+      this.setState({
+        view: view
+      });
+
+      if (view === 'user') {
+        window.location = "".concat(CLIENT_BASE_URL, "?g=modules&n=dashboard&m=module_Personal_Information");
+      } else if (this.props.userLevel === 'Manager') {
+        window.location = "".concat(CLIENT_BASE_URL, "?g=modules&n=dashboard&m=module_Personal_Information");
+      } else if (this.props.userLevel === 'Admin') {
+        window.location = "".concat(CLIENT_BASE_URL, "?g=admin&n=dashboard&m=admin_Admin");
+      } //handleViewChange(view);
+
+    }
+  }, {
+    key: "render",
+    value: function render() {
+      var _this2 = this;
+
+      return /*#__PURE__*/_react["default"].createElement(_antd.ConfigProvider, {
+        theme: {
+          components: {
+            Switch: {
+              handleSize: 27,
+              // Size of the inner circle (handle)
+              trackHeight: 30,
+              // Height of the switch
+              borderRadius: 2,
+              // Square border (use 0 for a perfect square)
+              backgroundColor: "#f39c05"
+            }
+          }
+        }
+      }, /*#__PURE__*/_react["default"].createElement(_antd.Switch, {
+        className: "custom-switch",
+        checkedChildren: this.props.userLevel === 'Admin' ? 'Admin View' : 'Manager View',
+        unCheckedChildren: "Employee View",
+        defaultChecked: true,
+        style: {
+          padding: "0 16px",
+          width: '100%',
+          borderRadius: 0,
+          fontSize: 18
+        },
+        checked: this.state.view === 'admin',
+        onChange: function onChange(event) {
+          return _this2.handleChange(event);
+        }
+      }));
+    }
+  }]);
+
+  return UserViewSwitch;
+}(_react["default"].Component);
+
+var _default = UserViewSwitch;
+exports["default"] = _default;
+
+},{"./css/user-view-switch.css":4,"antd":"antd","react":"react"}],4:[function(require,module,exports){
+var css = "#UserViewSwitch  button {\n  background-color: #4E545C !important;\n  /* Custom handle color */\n}\n#UserViewSwitch  .ant-switch-inner-checked {\n  font-size: 14px !important;\n  font-weight: 400 !important;\n}\n#UserViewSwitch  .ant-switch-inner-unchecked {\n  font-size: 14px !important;\n  font-weight: 400 !important;\n}\n"; (require("browserify-css").createStyle(css, { "href": "web\\components\\css\\user-view-switch.css" }, { "insertAt": "bottom" })); module.exports = css;
+},{"browserify-css":1}]},{},[2])
+
+//# sourceMappingURL=common-bundle.js.map
